@@ -1,0 +1,8 @@
+[project]
+name = "geo-orbits"
+version = "0.1.0"
+description = "Manim animations: how a geostationary orbit differs from other orbits"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "manim>=0.19",
+]
